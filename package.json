@@ -1,0 +1,14 @@
+{
+  "name": "goma_trade_data",
+  "version": "1.0.0",
+  "description": "this code is for scraping Goma-China trade data form the internet then cleaning it before dumping it in a API that will help for visualisation and analytics",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Idrissa Elie",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parser": "^3.2.0"
+  }
+}
